@@ -134,13 +134,13 @@ const page = (f, i) => {
 <link rel="icon" type="image/png" href="${root}favicon.png">
 <link rel="preload" href="${root}assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${root}assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${root}css/fonts.css">
-<link rel="stylesheet" href="${root}css/tokens.css">
-<link rel="stylesheet" href="${root}css/nav.css">
-<link rel="stylesheet" href="${root}css/animations.css">
-<link rel="stylesheet" href="${root}css/main.css">
-<link rel="stylesheet" href="${root}css/svg-decorations.css">
-<link rel="stylesheet" href="${root}css/fellows.css">
+<link rel="stylesheet" href="${root}css/fonts.css?v=4">
+<link rel="stylesheet" href="${root}css/tokens.css?v=4">
+<link rel="stylesheet" href="${root}css/nav.css?v=4">
+<link rel="stylesheet" href="${root}css/animations.css?v=4">
+<link rel="stylesheet" href="${root}css/main.css?v=4">
+<link rel="stylesheet" href="${root}css/svg-decorations.css?v=4">
+<link rel="stylesheet" href="${root}css/fellows.css?v=4">
 
 ${ld}
 </head>
@@ -232,7 +232,7 @@ ${f.bio.map((p) => `            <p>${esc(p)}</p>`).join('\n')}
   <a href="mailto:team@ascensia.foundation">Contact</a>
 </div>
 
-<script src="${root}js/scroll.js"></script>
+<script src="${root}js/scroll.js?v=4"></script>
 </body>
 </html>
 `;
