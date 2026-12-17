@@ -100,7 +100,7 @@
 .fellow-more{
   margin-top:8px;
   font-family:var(--sans);
-  font-size:9px;
+  font-size:11px;
   font-weight:500;
   letter-spacing:.2em;
   text-transform:uppercase;
@@ -132,7 +132,7 @@
   align-items:center;
   gap:8px;
   font-family:var(--sans);
-  font-size:10px;
+  font-size:12px;
   font-weight:500;
   letter-spacing:.22em;
   text-transform:uppercase;
@@ -233,7 +233,7 @@
 .fellow-page-nav a.next{text-align:right;align-items:flex-end;}
 .fellow-page-nav .dir{
   font-family:var(--sans);
-  font-size:10px;
+  font-size:12px;
   font-weight:500;
   letter-spacing:.22em;
   text-transform:uppercase;

@@ -133,7 +133,7 @@ const page = (f, i) => {
 <meta name="twitter:image" content="${img}">
 <link rel="icon" type="image/png" href="${root}favicon.png">
 <link rel="preload" href="${root}assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${root}assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${root}assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${root}css/fonts.css">
 <link rel="stylesheet" href="${root}css/tokens.css">
 <link rel="stylesheet" href="${root}css/nav.css">
@@ -151,7 +151,7 @@ ${ld}
 
   <div class="sheet">
     <nav class="nav">
-      <a href="${root}index.html" class="nav-logo" aria-label="Ascensia, home"><img src="${root}assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
+      <a href="${root}index.html" class="nav-logo" aria-label="Ascensia, home"><img src="${root}assets/logo-nav.png" alt="Ascensia" width="168" height="24"></a>
       <ul class="nav-links">
         <li><a href="${root}index.html">Home</a></li>
         <li><a href="${root}program.html">Program</a></li>
@@ -211,7 +211,7 @@ ${f.bio.map((p) => `            <p>${esc(p)}</p>`).join('\n')}
       <p class="closing-label">Get in touch</p>
       <a href="mailto:team@ascensia.foundation" class="closing-email">team@ascensia.foundation</a>
       <div style="margin-top:28px;margin-bottom:28px;">
-        <p style="font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;">Follow</p>
+        <p style="font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;">Follow</p>
         <div class="closing-nav" style="margin-bottom:0;">
           <a href="https://www.instagram.com/ascensia.foundation/" target="_blank" rel="noopener" style="font-size:11px;letter-spacing:0;text-transform:none;">Instagram</a>
           <a href="https://www.linkedin.com/company/ascensia-fellowship" target="_blank" rel="noopener" style="font-size:11px;letter-spacing:0;text-transform:none;">LinkedIn</a>

@@ -33,7 +33,7 @@
   --rose-wash:    rgba(160,98,74,.14);
 
   /* Typography */
-  --serif:        'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --serif:        'Newsreader', Georgia, 'Times New Roman', serif;
   --sans:         'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --body:         'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
@@ -76,8 +76,8 @@ ul{list-style:none;}
 
 /* ── EYEBROW ── */
 .eyebrow{
-  font-family:var(--sans);font-size:10px;font-weight:400;
-  letter-spacing:.34em;text-transform:uppercase;color:var(--gold);
+  font-family:var(--sans);font-size:12px;font-weight:400;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
   margin-bottom:20px;display:flex;align-items:center;gap:10px;
 }
 .eyebrow::before{content:'';width:16px;height:.5px;background:currentColor;}
@@ -118,7 +118,7 @@ button,[role="button"],[type="submit"]{cursor:pointer;}
 /* ── BUTTON ── */
 .btn{
   display:inline-block;
-  font-family:var(--sans);font-size:10px;font-weight:500;
+  font-family:var(--sans);font-size:12px;font-weight:500;
   letter-spacing:.2em;text-transform:uppercase;
   padding:14px 36px;border-radius:3px;cursor:pointer;
   transition:transform .3s var(--ease),box-shadow .3s;

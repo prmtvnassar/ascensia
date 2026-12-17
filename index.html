@@ -30,7 +30,7 @@
 
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/nav.css">
@@ -42,8 +42,8 @@
 
 .hero{padding:80px var(--sheet-pad) 72px;border-bottom:var(--rule);position:relative;overflow:hidden;}
 .hero-tag{
-  font-family:var(--sans);font-size:10px;font-weight:400;
-  letter-spacing:.36em;text-transform:uppercase;color:rgba(28,20,9,.32);
+  font-family:var(--sans);font-size:12px;font-weight:400;
+  letter-spacing:.2em;text-transform:uppercase;color:rgba(28,20,9,.32);
   margin-bottom:44px;opacity:0;animation:fadeUp .7s .2s both;
 }
 .hero h1{
@@ -66,7 +66,7 @@
 }
 .btn-gold{
   background:var(--gold);color:#fff;
-  font-family:var(--sans);font-size:10px;font-weight:500;
+  font-family:var(--sans);font-size:12px;font-weight:500;
   letter-spacing:.2em;text-transform:uppercase;
   padding:14px 36px;border-radius:3px;
   transition:transform .3s var(--ease),box-shadow .3s,background .2s;
@@ -74,7 +74,7 @@
 .btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,164,74,.35);background:#b8922e;}
 .btn-ghost{
   background:transparent;color:var(--ink-3);
-  font-family:var(--sans);font-size:10px;font-weight:400;
+  font-family:var(--sans);font-size:12px;font-weight:400;
   letter-spacing:.2em;text-transform:uppercase;
   padding:14px 28px;border-radius:3px;
   border:var(--rule);transition:color .2s,background .2s;
@@ -97,7 +97,7 @@
 .mailing-form input::placeholder{color:var(--ink-3);}
 .mailing-form button{
   padding:12px 18px;
-  font-family:var(--sans);font-size:9px;font-weight:500;
+  font-family:var(--sans);font-size:11px;font-weight:500;
   letter-spacing:.2em;text-transform:uppercase;
   color:var(--sheet-bg);background:var(--ink);
   border:none;transition:background .2s;white-space:nowrap;}
@@ -143,7 +143,7 @@
 }
 .pillar-link{
   display:inline-flex;align-items:center;gap:6px;
-  margin-top:16px;font-family:var(--sans);font-size:10px;font-weight:400;
+  margin-top:16px;font-family:var(--sans);font-size:12px;font-weight:400;
   letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dim);
   transition:gap .2s;}
 .pillar-link:hover{gap:10px;}
@@ -255,7 +255,7 @@
 
   <div class="sheet">
     <nav class="nav">
-      <a href="index.html" class="nav-logo" aria-label="Ascensia, home"><img src="assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
+      <a href="index.html" class="nav-logo" aria-label="Ascensia, home"><img src="assets/logo-nav.png" alt="Ascensia" width="168" height="24"></a>
       <ul class="nav-links">
         <li><a href="program.html">Program</a></li>
         <li><a href="advisors.html">Advisors</a></li>
@@ -473,7 +473,7 @@
   <div style="max-width:360px;margin:0 auto 32px;">
     <form class="mailing-form" action="https://formsubmit.co/team@ascensia.foundation" method="POST" onsubmit="doSignup(event)" style="max-width:100%;">
       <input type="email" name="email" placeholder="your@email.com" required style="flex:1;padding:12px 16px;font-family:var(--sans);font-size:13px;font-weight:300;color:var(--ink);background:transparent;border:none;outline:none;">
-      <button type="submit" style="padding:12px 18px;font-family:var(--sans);font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--sheet-bg);background:var(--ink);border:none;transition:background .2s;white-space:nowrap;cursor:pointer;">Stay updated</button>
+      <button type="submit" style="padding:12px 18px;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--sheet-bg);background:var(--ink);border:none;transition:background .2s;white-space:nowrap;cursor:pointer;">Stay updated</button>
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_subject" value="New Subscriber!">
     </form>
@@ -484,7 +484,7 @@
 
   <!-- Social media links -->
   <div style="margin-top:28px;margin-bottom:28px;">
-    <p style="font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;">Follow</p>
+    <p style="font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;">Follow</p>
     <div style="display:flex;justify-content:center;gap:24px;">
       <a href="https://www.instagram.com/ascensia.foundation/" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:pointer;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">Instagram</a>
       <a href="https://www.linkedin.com/company/ascensia-fellowship" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:pointer;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">LinkedIn</a>
