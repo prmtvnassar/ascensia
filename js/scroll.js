@@ -2,7 +2,7 @@
 (function(){
 
   /* hero headline */
-  document.querySelectorAll('.hero-line span').forEach(s=>s.classList.add('go'));
+  document.querySelectorAll('.hero-line > span').forEach(s=>s.classList.add('go'));
 
   /* reveal on scroll */
   const io=new IntersectionObserver(entries=>{

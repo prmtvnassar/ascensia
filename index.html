@@ -29,9 +29,9 @@
 <meta name="twitter:image" content="https://ascensia.foundation/images/og-one.png">
 
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/nav.css">
 <link rel="stylesheet" href="css/animations.css">
@@ -49,7 +49,7 @@
 .hero h1{
   font-family:var(--serif);
   font-size:clamp(38px,6vw,68px);font-weight:400;
-  line-height:1.07;letter-spacing:-.02em;color:var(--ink);
+  line-height:1.07;letter-spacing:-.005em;color:var(--ink);
   margin-bottom:24px;
 }
 .hero-sub{
@@ -70,20 +70,16 @@
   letter-spacing:.2em;text-transform:uppercase;
   padding:14px 36px;border-radius:3px;
   transition:transform .3s var(--ease),box-shadow .3s,background .2s;
-  display:inline-block;
-  cursor:none !important;
-}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,164,74,.35);background:#b8922e;cursor:none !important;}
+  display:inline-block;}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,164,74,.35);background:#b8922e;}
 .btn-ghost{
   background:transparent;color:var(--ink-3);
   font-family:var(--sans);font-size:10px;font-weight:400;
   letter-spacing:.2em;text-transform:uppercase;
   padding:14px 28px;border-radius:3px;
   border:var(--rule);transition:color .2s,background .2s;
-  display:inline-block;
-  cursor:none !important;
-}
-.btn-ghost:hover{color:var(--ink);background:var(--ink-faint);cursor:none !important;}
+  display:inline-block;}
+.btn-ghost:hover{color:var(--ink);background:var(--ink-faint);}
 
 /* mailing list */
 .mailing-row{opacity:0;animation:fadeUp .8s 1.25s both;display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
@@ -104,10 +100,8 @@
   font-family:var(--sans);font-size:9px;font-weight:500;
   letter-spacing:.2em;text-transform:uppercase;
   color:var(--sheet-bg);background:var(--ink);
-  border:none;transition:background .2s;white-space:nowrap;
-  cursor:none !important;
-}
-.mailing-form button:hover{background:#2E2210;cursor:none !important;}
+  border:none;transition:background .2s;white-space:nowrap;}
+.mailing-form button:hover{background:#2E2210;}
 .mailing-note{font-family:var(--sans);font-size:11px;font-weight:300;color:var(--ink-3);}
 .form-ok{display:none;font-family:var(--sans);font-size:13px;color:var(--rose);padding:12px 0;}
 
@@ -151,10 +145,8 @@
   display:inline-flex;align-items:center;gap:6px;
   margin-top:16px;font-family:var(--sans);font-size:10px;font-weight:400;
   letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dim);
-  transition:gap .2s;
-  cursor:none !important;
-}
-.pillar-link:hover{gap:10px;cursor:none !important;}
+  transition:gap .2s;}
+.pillar-link:hover{gap:10px;}
 .pillar-link::after{content:'→';}
 
 /* advisors strip */
@@ -167,7 +159,7 @@
 .advisor-strip-stat{display:flex;align-items:baseline;gap:10px;}
 .advisor-strip-n{
   font-family:var(--serif);font-size:clamp(36px,5vw,52px);font-weight:400;
-  letter-spacing:-.03em;color:var(--ink);
+  letter-spacing:-.01em;color:var(--ink);
 }
 .advisor-strip-l{
   font-family:var(--sans);font-size:12px;font-weight:300;
@@ -185,19 +177,6 @@
 /* nav scrolled */
 .nav.scrolled{border-bottom-color:rgba(201,164,74,.14);}
 
-/* OVERRIDE ALL CURSORS */
-a, button, .partner-card, .nav-cta, .person-li, .home-link, .closing-email, 
-[role="button"], [type="submit"], .nav-links a, .nav-mobile a, .logo, .nav-logo,
-.btn-gold, .btn-ghost, .btn-ink, .pillar-link, .mailing-form button {
-  cursor: none !important;
-}
-
-a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover, 
-.home-link:hover, .closing-email:hover, .nav-links a:hover, .nav-mobile a:hover,
-.logo:hover, .nav-logo:hover, .btn-gold:hover, .btn-ghost:hover, .btn-ink:hover,
-.pillar-link:hover, .mailing-form button:hover {
-  cursor: none !important;
-}
 
 @media(max-width:860px){
   .pillars-grid{grid-template-columns:1fr;}
@@ -270,19 +249,13 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
 </head>
 <body>
-<div id="cur"></div>
-<div id="cur-r"></div>
-
 <div class="page-wrap">
   <div class="blob blob-1"></div>
   <div class="blob blob-2"></div>
 
   <div class="sheet">
     <nav class="nav">
-      <a href="index.html" class="nav-logo">
-        <div class="nav-logo-mark"><span></span><span></span><span></span><span></span></div>
-        Ascensia
-      </a>
+      <a href="index.html" class="nav-logo" aria-label="Ascensia, home"><img src="assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
       <ul class="nav-links">
         <li><a href="program.html">Program</a></li>
         <li><a href="advisors.html">Advisors</a></li>
@@ -500,7 +473,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
   <div style="max-width:360px;margin:0 auto 32px;">
     <form class="mailing-form" action="https://formsubmit.co/team@ascensia.foundation" method="POST" onsubmit="doSignup(event)" style="max-width:100%;">
       <input type="email" name="email" placeholder="your@email.com" required style="flex:1;padding:12px 16px;font-family:var(--sans);font-size:13px;font-weight:300;color:var(--ink);background:transparent;border:none;outline:none;">
-      <button type="submit" style="padding:12px 18px;font-family:var(--sans);font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--sheet-bg);background:var(--ink);border:none;transition:background .2s;white-space:nowrap;cursor:none !important;">Stay updated</button>
+      <button type="submit" style="padding:12px 18px;font-family:var(--sans);font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--sheet-bg);background:var(--ink);border:none;transition:background .2s;white-space:nowrap;cursor:pointer;">Stay updated</button>
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_subject" value="New Subscriber!">
     </form>
@@ -513,8 +486,8 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
   <div style="margin-top:28px;margin-bottom:28px;">
     <p style="font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;">Follow</p>
     <div style="display:flex;justify-content:center;gap:24px;">
-      <a href="https://www.instagram.com/ascensia.foundation/" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:none;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">Instagram</a>
-      <a href="https://www.linkedin.com/company/ascensia-fellowship" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:none;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">LinkedIn</a>
+      <a href="https://www.instagram.com/ascensia.foundation/" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:pointer;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">Instagram</a>
+      <a href="https://www.linkedin.com/company/ascensia-fellowship" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:pointer;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">LinkedIn</a>
     </div>
   </div>
 
@@ -557,8 +530,6 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
   <a href="mailto:team@ascensia.foundation">Contact</a>
 </div>
 
-<script src="js/pixel-trail.js"></script>
-<script src="js/cursor.js"></script>
 <script src="js/scroll.js"></script>
 <script>
 function doSignup(e){

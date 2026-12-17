@@ -29,15 +29,11 @@
 <!-- Security meta tags -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <!-- Favicon: ascending lines mark -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231E1714'/><line x1='23' y1='7'  x2='29' y2='7'  stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='17' y1='13' x2='29' y2='13' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='11' y1='19' x2='29' y2='19' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='3'  y1='25' x2='29' y2='25' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/></svg>">
-  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231E1714'/><line x1='23' y1='7'  x2='29' y2='7'  stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='17' y1='13' x2='29' y2='13' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='11' y1='19' x2='29' y2='19' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='3'  y1='25' x2='29' y2='25' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/></svg>">
-  <!-- Font preconnect & preload (non-blocking) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@200;300;400;500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@200;300;400;500&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@200;300;400;500&display=swap"></noscript>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+<link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
 
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/nav.css">
@@ -75,7 +71,6 @@
   background: var(--ink-2);
   padding: 52px 36px;
   transition: background 0.35s;
-  cursor: none;
 }
 .pcard:hover { background: #1a1512; }
 .pcard-icon {
@@ -124,7 +119,7 @@
   font-size: clamp(48px,6vw,80px);
   font-weight: 300;
   line-height: 1;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   color: var(--gold);
   margin-bottom: 16px;
 }
@@ -223,14 +218,9 @@
 </style>
 </head>
 <body>
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
 <div class="beta-banner">Beta website. Ascensia has not yet launched. Content is subject to change.</div>
 <nav class="nav">
-  <a href="index.html" class="nav-logo">
-    <div class="nav-logo-mark"><span></span><span></span><span></span><span></span></div>
-    Ascensia
-  </a>
+  <a href="index.html" class="nav-logo" aria-label="Ascensia, home"><img src="assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
   <ul class="nav-links">
     <li><a href="program.html">Program</a></li>
     <li><a href="advisors.html">Advisors</a></li>
@@ -359,7 +349,6 @@
 
 <footer id="main-footer"></footer>
 <script src="js/main.js"></script>
-<script src="js/cursor.js"></script>
 <script src="js/scroll.js"></script>
 </body>
 </html>

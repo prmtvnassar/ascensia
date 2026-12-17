@@ -11,10 +11,7 @@
       <div class="footer-top">
         <div>
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px">
-            <div class="logo-mark static">
-              <span></span><span></span><span></span><span></span><span></span>
-            </div>
-            <span class="logo-wordmark">Ascensia</span>
+            <img src="assets/logo-nav.png" alt="Ascensia" width="182" height="26">
           </div>
           <p class="footer-brand-tagline">Democratizing Global Admissions</p>
         </div>

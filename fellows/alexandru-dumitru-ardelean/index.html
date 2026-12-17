@@ -24,9 +24,9 @@
 <meta name="twitter:description" content="Alexandru is a student researcher from Romania working at the intersection of generative AI and structural biology.">
 <meta name="twitter:image" content="https://ascensia.foundation/images/fellows/lg/alexandru-dumitru-ardelean.jpg">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../../assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/fonts.css">
 <link rel="stylesheet" href="../../css/tokens.css">
 <link rel="stylesheet" href="../../css/nav.css">
 <link rel="stylesheet" href="../../css/animations.css">
@@ -86,19 +86,13 @@
 </script>
 </head>
 <body>
-<div id="cur"></div>
-<div id="cur-r"></div>
-
 <div class="page-wrap">
   <div class="blob blob-1"></div>
   <div class="blob blob-2"></div>
 
   <div class="sheet">
     <nav class="nav">
-      <a href="../../index.html" class="nav-logo">
-        <div class="nav-logo-mark"><span></span><span></span><span></span><span></span></div>
-        Ascensia
-      </a>
+      <a href="../../index.html" class="nav-logo" aria-label="Ascensia, home"><img src="../../assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
       <ul class="nav-links">
         <li><a href="../../index.html">Home</a></li>
         <li><a href="../../program.html">Program</a></li>
@@ -144,8 +138,8 @@
     <div class="rule-warm"></div>
 
     <section class="pad" style="position:relative;overflow:hidden;">
-      <p class="eyebrow">The cohort</p>
-      <h2 class="section-h">Meet the other fellows.</h2>
+      <p class="eyebrow">2026 fellows</p>
+      <h2 class="section-h">The rest of the cohort.</h2>
       <div class="fellows-grid">
         <a class="fellow-card" href="../../fellows/adior-kuer-bul/" data-search="Adior Kuer Bul South Sudan">
           <div class="fellow-photo"><img src="../../images/fellows/sm/adior-kuer-bul.jpg" alt="" loading="lazy" width="72" height="72"></div>
@@ -371,8 +365,6 @@
   <a href="mailto:team@ascensia.foundation">Contact</a>
 </div>
 
-<script src="../../js/pixel-trail.js"></script>
-<script src="../../js/cursor.js"></script>
 <script src="../../js/scroll.js"></script>
 </body>
 </html>

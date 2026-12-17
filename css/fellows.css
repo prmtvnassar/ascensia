@@ -48,7 +48,6 @@
   transition:background .3s;
   position:relative;
   overflow:hidden;
-  cursor:none;
 }
 .fellow-card:hover,
 .fellow-card:focus-visible{background:var(--sheet-bg-alt);}
@@ -73,7 +72,7 @@
 .fellow-info{flex:1;min-width:0;}
 .fellow-name{
   font-family:var(--serif);
-  font-size:16px;
+  font-size:18px;
   font-weight:400;
   color:var(--ink);
   margin-bottom:2px;
@@ -140,7 +139,6 @@
   color:var(--ink-3);
   margin-bottom:36px;
   transition:color .2s;
-  cursor:none;
 }
 .fellow-back:hover{color:var(--ink);}
 .fellow-back .arrow{font-size:14px;line-height:1;transition:transform .2s;}
@@ -209,7 +207,7 @@
 .fellow-page-body p{
   font-family:var(--sans);
   font-size:15px;
-  font-weight:300;
+  font-weight:400;
   line-height:1.88;
   color:var(--ink-2);
   margin-bottom:18px;
@@ -231,7 +229,6 @@
   flex-direction:column;
   gap:4px;
   min-width:0;
-  cursor:none;
 }
 .fellow-page-nav a.next{text-align:right;align-items:flex-end;}
 .fellow-page-nav .dir{
@@ -249,7 +246,7 @@
 .fellow-page-nav .dir .arrow{font-size:14px;line-height:1;transition:transform .2s;}
 .fellow-page-nav .who{
   font-family:var(--serif);
-  font-size:17px;
+  font-size:20px;
   line-height:1.25;
   color:var(--ink);
   transition:color .2s;
@@ -279,9 +276,9 @@
   .fellows-grid{grid-template-columns:1fr;}
   .fellow-card{padding:20px 16px;}
   .fellow-photo{width:60px;height:60px;}
-  .fellow-name{font-size:15px;}
+  .fellow-name{font-size:17px;}
   .fellow-page{padding-top:32px;}
   .fellow-back{margin-bottom:24px;}
   .fellow-page-nav{gap:12px;margin-top:40px;}
-  .fellow-page-nav .who{font-size:15px;}
+  .fellow-page-nav .who{font-size:17px;}
 }

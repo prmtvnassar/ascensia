@@ -12,12 +12,11 @@
 <meta http-equiv="X-Frame-Options" content="DENY">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <!-- Favicon -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23F5F0EB'/><line x1='23' y1='7'  x2='29' y2='7'  stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='17' y1='13' x2='29' y2='13' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='11' y1='19' x2='29' y2='19' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/><line x1='3'  y1='25' x2='29' y2='25' stroke='%23D4A853' stroke-width='2.2' stroke-linecap='square'/></svg>">
+<link rel="icon" type="image/png" href="/favicon.png">
 <!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap"></noscript>
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
 <style>
   :root {
     --cream: #F5F0EB;
@@ -25,8 +24,8 @@
     --gold: #D4A853;
     --copper: #A67C68;
     --rose: #C4A491;
-    --serif: 'Cormorant Garamond', Georgia, serif;
-    --sans: 'Outfit', system-ui, sans-serif;
+    --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+    --sans: 'Montserrat', system-ui, sans-serif;
   }
   * { margin:0; padding:0; box-sizing:border-box; }
   body {
@@ -74,7 +73,7 @@
     font-size: clamp(120px, 22vw, 260px);
     font-weight: 300;
     line-height: 1;
-    letter-spacing: -0.06em;
+    letter-spacing: -0.02em;
     color: rgba(30,23,20,0.06);
     position: absolute;
     top: 50%; left: 50%;
@@ -191,7 +190,7 @@
 
 <div class="content">
   <a href="/" class="logo">
-    <img src="/images/logo-white.png" alt="Ascensia">
+    <img src="/assets/logo-nav.png" alt="Ascensia" width="182" height="26">
   </a>
 
   <div class="eyebrow">Page not found</div>

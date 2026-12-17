@@ -132,9 +132,9 @@ const page = (f, i) => {
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${img}">
 <link rel="icon" type="image/png" href="${root}favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="${root}assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${root}assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${root}css/fonts.css">
 <link rel="stylesheet" href="${root}css/tokens.css">
 <link rel="stylesheet" href="${root}css/nav.css">
 <link rel="stylesheet" href="${root}css/animations.css">
@@ -145,19 +145,13 @@ const page = (f, i) => {
 ${ld}
 </head>
 <body>
-<div id="cur"></div>
-<div id="cur-r"></div>
-
 <div class="page-wrap">
   <div class="blob blob-1"></div>
   <div class="blob blob-2"></div>
 
   <div class="sheet">
     <nav class="nav">
-      <a href="${root}index.html" class="nav-logo">
-        <div class="nav-logo-mark"><span></span><span></span><span></span><span></span></div>
-        Ascensia
-      </a>
+      <a href="${root}index.html" class="nav-logo" aria-label="Ascensia, home"><img src="${root}assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
       <ul class="nav-links">
         <li><a href="${root}index.html">Home</a></li>
         <li><a href="${root}program.html">Program</a></li>
@@ -202,8 +196,8 @@ ${f.bio.map((p) => `            <p>${esc(p)}</p>`).join('\n')}
     <div class="rule-warm"></div>
 
     <section class="pad" style="position:relative;overflow:hidden;">
-      <p class="eyebrow">The cohort</p>
-      <h2 class="section-h">Meet the other fellows.</h2>
+      <p class="eyebrow">2026 fellows</p>
+      <h2 class="section-h">The rest of the cohort.</h2>
       <div class="fellows-grid">
         ${others.map((o) => card(o, root)).join('\n        ')}
       </div>
@@ -238,8 +232,6 @@ ${f.bio.map((p) => `            <p>${esc(p)}</p>`).join('\n')}
   <a href="mailto:team@ascensia.foundation">Contact</a>
 </div>
 
-<script src="${root}js/pixel-trail.js"></script>
-<script src="${root}js/cursor.js"></script>
 <script src="${root}js/scroll.js"></script>
 </body>
 </html>

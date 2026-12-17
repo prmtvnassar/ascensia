@@ -23,9 +23,9 @@
 <meta name="twitter:description" content="Meet the advisors and mentors behind Ascensia Fellowship — students and graduates from top global universities who guide each Fellow one-to-one.">
 <meta name="twitter:image" content="https://ascensia.foundation/images/og-one.png">
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/nav.css">
 <link rel="stylesheet" href="css/animations.css">
@@ -123,10 +123,8 @@
   letter-spacing: .2em; text-transform: uppercase;
   color: var(--ink-3); padding: 6px 14px;
   border-radius: 2px; border: var(--rule);
-  background: transparent; transition: all .2s;
-  cursor: none !important;
-}
-.rtab:hover { color: var(--ink); background: var(--ink-faint); cursor: none !important; }
+  background: transparent; transition: all .2s;}
+.rtab:hover { color: var(--ink); background: var(--ink-faint);}
 .rtab.active { color: var(--sheet-bg); background: var(--ink); border-color: var(--ink); }
 
 /* uni grid */
@@ -141,11 +139,10 @@
   background: var(--sheet-bg);
   padding: 20px 18px;
   display: flex; align-items: center; gap: 12px;
-  transition: background .2s;
-  cursor: none !important;
-}
-.uni-card:hover { background: rgba(201,164,74,.06); cursor: none !important; }
+  transition: background .2s;}
+.uni-card:hover { background: rgba(201,164,74,.06);}
 .uni-card.hl { background: rgba(201,164,74,.12); }
+.uni-card, #map-pins g { cursor: pointer; }
 .uni-logo {
   width: 36px; height: 36px; flex-shrink: 0;
   border-radius: 6px; overflow: hidden;
@@ -154,7 +151,7 @@
 }
 .uni-logo img { width: 100%; height: 100%; object-fit: contain; }
 .uni-logo-fb {
-  font-family: var(--serif); font-size: 14px; font-weight: 600;
+  font-family: var(--serif); font-size: 15px; font-weight: 400;
   color: var(--gold);
 }
 .uni-info { flex: 1; min-width: 0; }
@@ -184,14 +181,10 @@
   border: var(--rule);
   border-radius: 4px;
   padding: 10px 26px;
-  transition: all 0.2s;
-  cursor: none !important;
-}
+  transition: all 0.2s;}
 .show-more-btn:hover {
   background: var(--ink-faint);
-  color: var(--ink);
-  cursor: none !important;
-}
+  color: var(--ink);}
 
 /* stats */
 .adv-stats {
@@ -199,7 +192,7 @@
   gap: .5px; background: var(--ink-faint);
 }
 .ast { background: var(--sheet-bg); padding: 36px var(--sheet-pad); display: flex; align-items: baseline; gap: 10px; }
-.ast-n { font-family: var(--serif); font-size: clamp(36px,5vw,56px); font-weight: 400; line-height:1; letter-spacing:-.03em; color: var(--ink); }
+.ast-n { font-family: var(--serif); font-size: clamp(36px,5vw,56px); font-weight: 400; line-height:1; letter-spacing:-.01em; color: var(--ink); }
 .ast-l { font-family: var(--sans); font-size: 12px; font-weight: 300; color: var(--ink-3); max-width: 130px; line-height: 1.5; }
 
 @media(max-width:860px){ .uni-grid{grid-template-columns:repeat(3,1fr);} .adv-stats{grid-template-columns:1fr 1fr;} }
@@ -255,18 +248,6 @@
   }
 }
 
-/* OVERRIDE ALL CURSORS */
-a, button, .partner-card, .nav-cta, .person-li, .home-link, .closing-email, 
-[role="button"], [type="submit"], .nav-links a, .nav-mobile a, .logo, .nav-logo,
-.rtab, .uni-card, .show-more-btn {
-  cursor: none !important;
-}
-
-a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover, 
-.home-link:hover, .closing-email:hover, .nav-links a:hover, .nav-mobile a:hover,
-.logo:hover, .nav-logo:hover, .rtab:hover, .uni-card:hover, .show-more-btn:hover {
-  cursor: none !important;
-}
 
 </style>
 
@@ -325,18 +306,13 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 </script>
 </head>
 <body>
-<div id="cur"></div><div id="cur-r"></div>
-
 <div class="page-wrap">
   <div class="blob blob-1"></div>
   <div class="blob blob-2"></div>
 
   <div class="sheet">
     <nav class="nav">
-      <a href="index.html" class="nav-logo">
-        <div class="nav-logo-mark"><span></span><span></span><span></span><span></span></div>
-        Ascensia
-      </a>
+      <a href="index.html" class="nav-logo" aria-label="Ascensia, home"><img src="assets/logo-nav.png" alt="Ascensia" width="210" height="30"></a>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="program.html">Program</a></li>
@@ -374,7 +350,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
     <!-- Row 1 -->
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="S">
-        <img src="images/april.jpeg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/april.jpeg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">University of Toronto</div>
       <div class="adv-card-info">
@@ -385,7 +361,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="M">
-        <img src="images/manya.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/manya.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">National University of Singapore</div>
       <div class="adv-card-info">
@@ -396,7 +372,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="C">
-        <img src="images/sid.jpeg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/sid.jpeg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">Oxford University</div>
       <div class="adv-card-info">
@@ -408,7 +384,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
     <!-- Row 2: NEW ADVISORS -->
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="A">
-        <img src="images/Alya.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/Alya.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">Caltech</div>
       <div class="adv-card-info">
@@ -419,7 +395,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="H">
-        <img src="images/huyen-main.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/huyen-main.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">University of Cambridge</div>
       <div class="adv-card-info">
@@ -430,7 +406,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="C">
-        <img src="images/cheri.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/cheri.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">Duke University</div>
       <div class="adv-card-info">
@@ -442,7 +418,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
     <!-- Row 3 -->
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="C">
-        <img src="images/may-crop.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/may-crop.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">Vanderbilt University</div>
       <div class="adv-card-info">
@@ -453,7 +429,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="C">
-        <img src="images/kat.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/kat.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">Yale University</div>
       <div class="adv-card-info">
@@ -464,7 +440,7 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
 
     <div class="adv-card">
       <div class="adv-card-photo" data-initial="T">
-        <img src="images/tony.jpg" alt="" loading="eager" onerror="this.remove()" style="filter:none;">
+        <img src="images/tony.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="filter:none;">
       </div>
       <div class="adv-card-uni">Massachusetts Institute of Technology</div>
       <div class="adv-card-info">
@@ -539,8 +515,8 @@ a:hover, button:hover, .partner-card:hover, .nav-cta:hover, .person-li:hover,
         <div style="margin-top:28px;margin-bottom:28px;">
     <p style="font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;">Follow</p>
     <div style="display:flex;justify-content:center;gap:24px;">
-      <a href="https://www.instagram.com/ascensia.foundation/" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:none;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">Instagram</a>
-      <a href="https://www.linkedin.com/company/ascensia-fellowship" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:none;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">LinkedIn</a>
+      <a href="https://www.instagram.com/ascensia.foundation/" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:pointer;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">Instagram</a>
+      <a href="https://www.linkedin.com/company/ascensia-fellowship" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:11px;color:var(--ink-2);text-decoration:none;transition:color .2s;cursor:pointer;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--ink-2)'">LinkedIn</a>
     </div>
   </div>
 
@@ -845,6 +821,7 @@ function buildGrid() {
     logoDiv.className = 'uni-logo';
     if (u.logo) {
       const img = document.createElement('img');
+      img.loading = 'lazy'; img.decoding = 'async'; img.width = 36; img.height = 36;
       img.src = u.logo; img.alt = u.name;
       img.onerror = () => { img.remove(); logoDiv.innerHTML = `<span class="uni-logo-fb">${u.initial}</span>`; };
       logoDiv.appendChild(img);
@@ -903,8 +880,6 @@ buildPins();
 buildGrid();
 </script>
 
-<script src="js/pixel-trail.js"></script>
-<script src="js/cursor.js"></script>
 <script src="js/scroll.js"></script>
 <script src="js/preferred-source.js"></script>
 </body>

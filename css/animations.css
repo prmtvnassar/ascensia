@@ -21,8 +21,8 @@
 
 /* hero line reveal */
 .hero-line{display:block;overflow:visible;}
-.hero-line span{display:block;transform:translateY(110%);}
-.hero-line span.go{animation:slideUp 1s var(--ease) both;}
-.hero-line:nth-child(1) span.go{animation-delay:.38s;}
-.hero-line:nth-child(2) span.go{animation-delay:.54s;}
-.hero-line:nth-child(3) span.go{animation-delay:.68s;}
+.hero-line > span{display:block;transform:translateY(110%);}
+.hero-line > span.go{animation:slideUp 1s var(--ease) both;}
+.hero-line:nth-child(1) > span.go{animation-delay:.38s;}
+.hero-line:nth-child(2) > span.go{animation-delay:.54s;}
+.hero-line:nth-child(3) > span.go{animation-delay:.68s;}
