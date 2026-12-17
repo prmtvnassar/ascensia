@@ -131,7 +131,7 @@ const page = (f, i) => {
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${img}">
-<link rel="icon" type="image/png" href="${root}favicon.png">
+<link rel="icon" type="image/png" href="${root}favicon.png?v=5">
 <link rel="preload" href="${root}assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${root}assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${root}css/fonts.css?v=4">
